@@ -1,0 +1,10 @@
+venv/
+data/
+__pycache__/
+*.pyc
+equation.png
+processed.png
+character_*.png
+linear_character_*.png
+.env
+.vscode/
